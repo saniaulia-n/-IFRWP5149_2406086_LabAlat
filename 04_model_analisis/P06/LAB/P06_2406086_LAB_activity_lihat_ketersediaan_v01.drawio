@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Halaman-1" id="I_EXmfS650DkgXMIP48T">
+    <mxGraphModel dx="1228" dy="674" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="bm0-WTvPiaBYRX86cBuh-1" parent="1" style="swimlane;html=1;startSize=30;align=center;fontFamily=Times New Roman;" value="Peminjaman" vertex="1">
+          <mxGeometry height="640" width="260" x="340" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="bm0-WTvPiaBYRX86cBuh-2" parent="bm0-WTvPiaBYRX86cBuh-1" style="ellipse;fillColor=#000000;strokeColor=#000000;html=1;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="125" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="bm0-WTvPiaBYRX86cBuh-3" parent="bm0-WTvPiaBYRX86cBuh-1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;" value="Membuka fungsi Lihat Ketersediaan&#xa;Peralatan" vertex="1">
+          <mxGeometry height="55" width="190" x="45" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="bm0-WTvPiaBYRX86cBuh-4" edge="1" parent="bm0-WTvPiaBYRX86cBuh-1" source="bm0-WTvPiaBYRX86cBuh-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;fontFamily=Times New Roman;" target="bm0-WTvPiaBYRX86cBuh-3">
+          <mxGeometry relative="1" x="0.0222" as="geometry" />
+        </mxCell>
+        <mxCell id="bm0-WTvPiaBYRX86cBuh-5" parent="1" style="swimlane;html=1;startSize=30;align=center;fontFamily=Times New Roman;" value="Sistem" vertex="1">
+          <mxGeometry height="640" width="275" x="600" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="bm0-WTvPiaBYRX86cBuh-6" parent="bm0-WTvPiaBYRX86cBuh-5" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;" value="Menampilkan daftar peralatan beserta&#xa;status ketersediaannya" vertex="1">
+          <mxGeometry height="55" width="190" x="40" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="bm0-WTvPiaBYRX86cBuh-7" parent="bm0-WTvPiaBYRX86cBuh-5" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;" value="Peralatan&#xa;tersedia?" vertex="1">
+          <mxGeometry height="60" width="120" x="75" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="bm0-WTvPiaBYRX86cBuh-8" parent="bm0-WTvPiaBYRX86cBuh-5" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#d5e8d4;strokeColor=#82b366;fontFamily=Times New Roman;" value="Menampilkan pesan tidak ada&#xa;peralatan yang tersedia" vertex="1">
+          <mxGeometry height="55" width="190" x="40" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="bm0-WTvPiaBYRX86cBuh-9" parent="bm0-WTvPiaBYRX86cBuh-5" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="40" width="50" x="110" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="bm0-WTvPiaBYRX86cBuh-10" parent="bm0-WTvPiaBYRX86cBuh-5" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;fontFamily=Times New Roman;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="120" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="bm0-WTvPiaBYRX86cBuh-11" edge="1" parent="bm0-WTvPiaBYRX86cBuh-5" source="bm0-WTvPiaBYRX86cBuh-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;fontFamily=Times New Roman;" target="bm0-WTvPiaBYRX86cBuh-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bm0-WTvPiaBYRX86cBuh-12" edge="1" parent="bm0-WTvPiaBYRX86cBuh-5" source="bm0-WTvPiaBYRX86cBuh-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;fontFamily=Times New Roman;" target="bm0-WTvPiaBYRX86cBuh-8" value="[tidak tersedia]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bm0-WTvPiaBYRX86cBuh-13" edge="1" parent="bm0-WTvPiaBYRX86cBuh-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Times New Roman;" target="bm0-WTvPiaBYRX86cBuh-9" value="[tersedia]">
+          <mxGeometry relative="1" x="-0.3433" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="245" y="330" />
+              <mxPoint x="245" y="530" />
+            </Array>
+            <mxPoint x="195" y="330" as="sourcePoint" />
+            <mxPoint x="159.99999999999977" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bm0-WTvPiaBYRX86cBuh-14" edge="1" parent="bm0-WTvPiaBYRX86cBuh-5" source="bm0-WTvPiaBYRX86cBuh-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;fontFamily=Times New Roman;" target="bm0-WTvPiaBYRX86cBuh-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bm0-WTvPiaBYRX86cBuh-15" edge="1" parent="bm0-WTvPiaBYRX86cBuh-5" source="bm0-WTvPiaBYRX86cBuh-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;fontFamily=Times New Roman;" target="bm0-WTvPiaBYRX86cBuh-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bm0-WTvPiaBYRX86cBuh-16" edge="1" parent="1" source="bm0-WTvPiaBYRX86cBuh-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;fontFamily=Times New Roman;" target="bm0-WTvPiaBYRX86cBuh-6">
+          <mxGeometry relative="1" x="0.0041" as="geometry">
+            <mxPoint x="285" y="307.5" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
