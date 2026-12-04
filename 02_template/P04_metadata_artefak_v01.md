@@ -1,4 +1,4 @@
-ID artefak         : LAB-P02-UC
+ID artefak         : LAB-P04-UC
 Judul              : penulisan relasi generalization dan collaboration
 Pertemuan          : 04
 Sumber kebutuhan   : modul

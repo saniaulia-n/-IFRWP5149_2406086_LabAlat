@@ -1,0 +1,7 @@
+
+| No. | Temuan | Perbaikan yang Diperlukan | Alasan |
+|---|---|---|---|
+| 1 | Penempatan action pada Activity Lihat Ketersediaan Peralatan belum sesuai dengan alur decision. | Pindahkan action **Menampilkan daftar peralatan beserta status ketersediaannya** ke cabang `[tersedia]` setelah decision **Peralatan tersedia**. | Agar alur sesuai ketentuan Jobsheet, yaitu daftar ditampilkan pada kondisi peralatan tersedia, sedangkan kondisi tidak tersedia menampilkan pesan pemberitahuan. |
+| 2 | Swimlane pada Activity Kelola Data Peralatan menggunakan nama Mahasiswa. | Ubah swimlane **Mahasiswa** menjadi **Petugas Laboratorium** dan sesuaikan penempatan action yang dilakukan petugas. | Jobsheet P06 menetapkan dua swimlane untuk diagram ini, yaitu Petugas Laboratorium dan Sistem. |
+| 3 | Cabang `[Tambah]` pada Activity Kelola Data Peralatan terhubung ke action **Memilih data peralatan yang akan diubah**. | Pisahkan alur tambah dari alur ubah, kemudian arahkan ketiga cabang pengelolaan menuju satu merge sebelum melanjutkan alur bersama. | Setiap cabang harus menggambarkan perilaku khusus yang sesuai dengan LAB-UC08, LAB-UC09, dan LAB-UC10. |
+| 4 | Penamaan action pada Activity Cetak Bukti Pengajuan belum sesuai dengan Jobsheet. | Ubah **Menginformasikan Pencetakan** menjadi **Mengonfirmasi pencetakan**. | Agar nama action sesuai dengan langkah skenario dan instruksi Activity Cetak Bukti Pengajuan. |

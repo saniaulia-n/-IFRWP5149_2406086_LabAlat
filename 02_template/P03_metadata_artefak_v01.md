@@ -1,4 +1,4 @@
-ID artefak         : LAB-P02-UC
+ID artefak         : LAB-P03-UC
 Judul              : penulisan relasi pada use case diagram
 Pertemuan          : 03
 Sumber kebutuhan   : modul

@@ -1,0 +1,319 @@
+<mxfile host="65bd71144e">
+    <diagram id="21n3kQtIs7X_kkFeaHCB" name="Page-1">
+        <mxGraphModel dx="1265" dy="1331" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#666666;" value="" vertex="1">
+                    <mxGeometry height="1000" width="1420" x="320" y="256" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#ffffff;strokeColor=#666666;" value="LabAlat" vertex="1">
+                    <mxGeometry height="26" width="110" x="320" y="230" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-7" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fontSize=13;" value="Kepala Laboran" vertex="1">
+                    <mxGeometry height="190" width="250" x="880" y="300" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-8" parent="-KDuhQROSD_pSn-5lxhi-7" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="- idKepala: int" vertex="1">
+                    <mxGeometry height="26" width="250" y="26" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-9" parent="-KDuhQROSD_pSn-5lxhi-7" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="- nama: String" vertex="1">
+                    <mxGeometry height="26" width="250" y="52" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-10" parent="-KDuhQROSD_pSn-5lxhi-7" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="- nip: String" vertex="1">
+                    <mxGeometry height="26" width="250" y="78" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-11" parent="-KDuhQROSD_pSn-5lxhi-7" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="- email: String" vertex="1">
+                    <mxGeometry height="26" width="250" y="104" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-12" parent="-KDuhQROSD_pSn-5lxhi-7" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="- noTelepon: String" vertex="1">
+                    <mxGeometry height="26" width="250" y="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-13" parent="-KDuhQROSD_pSn-5lxhi-7" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+                    <mxGeometry height="8" width="250" y="156" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-14" parent="-KDuhQROSD_pSn-5lxhi-7" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="+ lihatLaporanPeminjaman(): void" vertex="1">
+                    <mxGeometry height="26" width="250" y="164" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-15" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fontSize=13;" value="Petugas Laboran" vertex="1">
+                    <mxGeometry height="242" width="300" x="1400" y="300" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-16" parent="-KDuhQROSD_pSn-5lxhi-15" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="- idPetugas: int" vertex="1">
+                    <mxGeometry height="26" width="300" y="26" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-17" parent="-KDuhQROSD_pSn-5lxhi-15" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="- nama: String" vertex="1">
+                    <mxGeometry height="26" width="300" y="52" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-18" parent="-KDuhQROSD_pSn-5lxhi-15" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="- nip: String" vertex="1">
+                    <mxGeometry height="26" width="300" y="78" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-19" parent="-KDuhQROSD_pSn-5lxhi-15" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="- email: String" vertex="1">
+                    <mxGeometry height="26" width="300" y="104" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-20" parent="-KDuhQROSD_pSn-5lxhi-15" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="- noTelepon: String" vertex="1">
+                    <mxGeometry height="26" width="300" y="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-21" parent="-KDuhQROSD_pSn-5lxhi-15" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+                    <mxGeometry height="8" width="300" y="156" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-22" parent="-KDuhQROSD_pSn-5lxhi-15" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="+ prosesKeputusanPeminjaman(): void" vertex="1">
+                    <mxGeometry height="26" width="300" y="164" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-23" parent="-KDuhQROSD_pSn-5lxhi-15" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="+ catatPengembalianPeralatan(): void" vertex="1">
+                    <mxGeometry height="26" width="300" y="190" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-24" parent="-KDuhQROSD_pSn-5lxhi-15" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="+ kelolaDataPeralatan(): void" vertex="1">
+                    <mxGeometry height="26" width="300" y="216" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-25" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fontSize=13;" value="Peminjam" vertex="1">
+                    <mxGeometry height="242" width="380" x="360" y="640" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-26" parent="-KDuhQROSD_pSn-5lxhi-25" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="- idPeminjam: int" vertex="1">
+                    <mxGeometry height="26" width="380" y="26" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-27" parent="-KDuhQROSD_pSn-5lxhi-25" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="- nama: String" vertex="1">
+                    <mxGeometry height="26" width="380" y="52" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-28" parent="-KDuhQROSD_pSn-5lxhi-25" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="- email: String" vertex="1">
+                    <mxGeometry height="26" width="380" y="78" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-29" parent="-KDuhQROSD_pSn-5lxhi-25" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="- noTelepon: String" vertex="1">
+                    <mxGeometry height="26" width="380" y="104" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-30" parent="-KDuhQROSD_pSn-5lxhi-25" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+                    <mxGeometry height="8" width="380" y="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-31" parent="-KDuhQROSD_pSn-5lxhi-25" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="+ ajukanPeminjaman(): void" vertex="1">
+                    <mxGeometry height="26" width="380" y="138" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-32" parent="-KDuhQROSD_pSn-5lxhi-25" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="+ lihatKetersediaanPeralatan(): void" vertex="1">
+                    <mxGeometry height="26" width="380" y="164" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-33" parent="-KDuhQROSD_pSn-5lxhi-25" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="+ cetakBuktiPengajuan(): void" vertex="1">
+                    <mxGeometry height="26" width="380" y="190" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-34" parent="-KDuhQROSD_pSn-5lxhi-25" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="+ lihatRiwayatPeminjaman(): void" vertex="1">
+                    <mxGeometry height="26" width="380" y="216" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-35" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fontSize=13;" value="Peminjaman" vertex="1">
+                    <mxGeometry height="300" width="300" x="880" y="640" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-36" parent="-KDuhQROSD_pSn-5lxhi-35" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="- nomorPengajuan: String" vertex="1">
+                    <mxGeometry height="26" width="300" y="26" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-37" parent="-KDuhQROSD_pSn-5lxhi-35" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="- tanggalPengajuan: Date" vertex="1">
+                    <mxGeometry height="26" width="300" y="52" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-38" parent="-KDuhQROSD_pSn-5lxhi-35" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="- tanggalPinjam: Date" vertex="1">
+                    <mxGeometry height="26" width="300" y="78" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-39" parent="-KDuhQROSD_pSn-5lxhi-35" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="- tanggalRencanaKembali: Date" vertex="1">
+                    <mxGeometry height="26" width="300" y="104" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-40" parent="-KDuhQROSD_pSn-5lxhi-35" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="- keperluan: String" vertex="1">
+                    <mxGeometry height="26" width="300" y="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-41" parent="-KDuhQROSD_pSn-5lxhi-35" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="- status: StatusPeminjaman" vertex="1">
+                    <mxGeometry height="26" width="300" y="156" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-42" parent="-KDuhQROSD_pSn-5lxhi-35" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+                    <mxGeometry height="8" width="300" y="182" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-43" parent="-KDuhQROSD_pSn-5lxhi-35" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="+ ajukan(): void" vertex="1">
+                    <mxGeometry height="26" width="300" y="190" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-44" parent="-KDuhQROSD_pSn-5lxhi-35" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="+ prosesKeputusan(): void" vertex="1">
+                    <mxGeometry height="26" width="300" y="216" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-45" parent="-KDuhQROSD_pSn-5lxhi-35" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+                    <mxGeometry height="8" width="300" y="242" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-46" parent="-KDuhQROSD_pSn-5lxhi-35" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;whiteSpace=wrap;html=1;fontStyle=2;" value="aturan: pengembalian hanya bila status Dipinjam; berakhir Selesai" vertex="1">
+                    <mxGeometry height="50" width="300" y="250" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-47" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fontSize=13;" value="Peralatan" vertex="1">
+                    <mxGeometry height="398" width="300" x="1400" y="640" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-48" parent="-KDuhQROSD_pSn-5lxhi-47" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="- idPeralatan: int" vertex="1">
+                    <mxGeometry height="26" width="300" y="26" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-49" parent="-KDuhQROSD_pSn-5lxhi-47" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="- kodePeralatan: String" vertex="1">
+                    <mxGeometry height="26" width="300" y="52" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-50" parent="-KDuhQROSD_pSn-5lxhi-47" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="- namaPeralatan: String" vertex="1">
+                    <mxGeometry height="26" width="300" y="78" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-51" parent="-KDuhQROSD_pSn-5lxhi-47" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="- merk: String" vertex="1">
+                    <mxGeometry height="26" width="300" y="104" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-52" parent="-KDuhQROSD_pSn-5lxhi-47" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="- kategori: String" vertex="1">
+                    <mxGeometry height="26" width="300" y="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-53" parent="-KDuhQROSD_pSn-5lxhi-47" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="- lokasiPenyimpanan: String" vertex="1">
+                    <mxGeometry height="26" width="300" y="156" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-54" parent="-KDuhQROSD_pSn-5lxhi-47" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="- ketersediaan: boolean" vertex="1">
+                    <mxGeometry height="26" width="300" y="182" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-55" parent="-KDuhQROSD_pSn-5lxhi-47" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="- kondisi: KondisiPeralatan" vertex="1">
+                    <mxGeometry height="26" width="300" y="208" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-56" parent="-KDuhQROSD_pSn-5lxhi-47" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="- keadaan: boolean" vertex="1">
+                    <mxGeometry height="26" width="300" y="234" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-57" parent="-KDuhQROSD_pSn-5lxhi-47" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+                    <mxGeometry height="8" width="300" y="260" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-58" parent="-KDuhQROSD_pSn-5lxhi-47" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="+ tambah(): void" vertex="1">
+                    <mxGeometry height="26" width="300" y="268" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-59" parent="-KDuhQROSD_pSn-5lxhi-47" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="+ ubah(): void" vertex="1">
+                    <mxGeometry height="26" width="300" y="294" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-60" parent="-KDuhQROSD_pSn-5lxhi-47" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="+ hapus(): void" vertex="1">
+                    <mxGeometry height="26" width="300" y="320" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-61" parent="-KDuhQROSD_pSn-5lxhi-47" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="+ periksaKetersediaan(): boolean" vertex="1">
+                    <mxGeometry height="26" width="300" y="346" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-62" parent="-KDuhQROSD_pSn-5lxhi-47" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="+ periksaKondisi(): KondisiPeralatan" vertex="1">
+                    <mxGeometry height="26" width="300" y="372" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-63" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fontSize=13;" value="Dosen" vertex="1">
+                    <mxGeometry height="112" width="180" x="360" y="990" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-64" parent="-KDuhQROSD_pSn-5lxhi-63" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="- nidn: String" vertex="1">
+                    <mxGeometry height="26" width="180" y="26" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-65" parent="-KDuhQROSD_pSn-5lxhi-63" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="- programStudi: String" vertex="1">
+                    <mxGeometry height="26" width="180" y="52" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-66" parent="-KDuhQROSD_pSn-5lxhi-63" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="- jabatanAkademik: String" vertex="1">
+                    <mxGeometry height="26" width="180" y="78" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-67" parent="-KDuhQROSD_pSn-5lxhi-63" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+                    <mxGeometry height="8" width="180" y="104" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-68" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fontSize=13;" value="Mahasiswa" vertex="1">
+                    <mxGeometry height="112" width="180" x="560" y="990" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-69" parent="-KDuhQROSD_pSn-5lxhi-68" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="- nim: String" vertex="1">
+                    <mxGeometry height="26" width="180" y="26" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-70" parent="-KDuhQROSD_pSn-5lxhi-68" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="- programStudi: String" vertex="1">
+                    <mxGeometry height="26" width="180" y="52" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-71" parent="-KDuhQROSD_pSn-5lxhi-68" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="- angkatan: int" vertex="1">
+                    <mxGeometry height="26" width="180" y="78" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-72" parent="-KDuhQROSD_pSn-5lxhi-68" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+                    <mxGeometry height="8" width="180" y="104" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-73" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fontSize=13;" value="Pengembalian" vertex="1">
+                    <mxGeometry height="164" width="300" x="880" y="1040" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-74" parent="-KDuhQROSD_pSn-5lxhi-73" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="- idPengembalian: int" vertex="1">
+                    <mxGeometry height="26" width="300" y="26" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-75" parent="-KDuhQROSD_pSn-5lxhi-73" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="- tanggalKembali: Date" vertex="1">
+                    <mxGeometry height="26" width="300" y="52" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-76" parent="-KDuhQROSD_pSn-5lxhi-73" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="- kondisiSaatKembali: KondisiPeralatan" vertex="1">
+                    <mxGeometry height="26" width="300" y="78" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-77" parent="-KDuhQROSD_pSn-5lxhi-73" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="- catatan: String" vertex="1">
+                    <mxGeometry height="26" width="300" y="104" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-78" parent="-KDuhQROSD_pSn-5lxhi-73" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+                    <mxGeometry height="8" width="300" y="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-79" parent="-KDuhQROSD_pSn-5lxhi-73" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=12;" value="+ catatPengembalian(): void" vertex="1">
+                    <mxGeometry height="26" width="300" y="138" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-89" edge="1" parent="1" source="-KDuhQROSD_pSn-5lxhi-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;labelBackgroundColor=default;fontSize=12;verticalAlign=bottom;exitX=1;exitY=0.248;exitDx=0;exitDy=0;entryX=0;entryY=0.184;entryDx=0;entryDy=0;" target="-KDuhQROSD_pSn-5lxhi-35" value="mengajukan">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-90" connectable="0" parent="-KDuhQROSD_pSn-5lxhi-89" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" value="1" vertex="1">
+                    <mxGeometry relative="1" x="-0.8" y="-1" as="geometry">
+                        <mxPoint y="12" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-91" connectable="0" parent="-KDuhQROSD_pSn-5lxhi-89" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" value="0..*" vertex="1">
+                    <mxGeometry relative="1" x="0.8" y="-1" as="geometry">
+                        <mxPoint y="12" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-92" edge="1" parent="1" source="-KDuhQROSD_pSn-5lxhi-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;labelBackgroundColor=default;fontSize=12;verticalAlign=bottom;exitX=1;exitY=0.2;exitDx=0;exitDy=0;entryX=0;entryY=0.1508;entryDx=0;entryDy=0;" target="-KDuhQROSD_pSn-5lxhi-47" value="merujuk peralatan yang dipinjam">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-93" connectable="0" parent="-KDuhQROSD_pSn-5lxhi-92" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" value="0..*" vertex="1">
+                    <mxGeometry relative="1" x="-0.88" y="-1" as="geometry">
+                        <mxPoint y="12" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-94" connectable="0" parent="-KDuhQROSD_pSn-5lxhi-92" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" value="1" vertex="1">
+                    <mxGeometry relative="1" x="0.88" y="-1" as="geometry">
+                        <mxPoint y="12" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-95" edge="1" parent="1" source="-KDuhQROSD_pSn-5lxhi-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;startArrow=diamondThin;startFill=1;startSize=16;labelBackgroundColor=default;fontSize=12;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="-KDuhQROSD_pSn-5lxhi-73" value="mencatat pengembalian dari">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-96" connectable="0" parent="-KDuhQROSD_pSn-5lxhi-95" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" value="1" vertex="1">
+                    <mxGeometry relative="1" x="-0.8" y="-1" as="geometry">
+                        <mxPoint x="16" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-97" connectable="0" parent="-KDuhQROSD_pSn-5lxhi-95" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" value="0..1" vertex="1">
+                    <mxGeometry relative="1" x="0.8" y="-1" as="geometry">
+                        <mxPoint x="22" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-98" edge="1" parent="1" source="-KDuhQROSD_pSn-5lxhi-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;labelBackgroundColor=default;fontSize=12;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.4167;entryY=0;entryDx=0;entryDy=0;" target="-KDuhQROSD_pSn-5lxhi-35" value="melihat laporan">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-99" connectable="0" parent="-KDuhQROSD_pSn-5lxhi-98" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" value="1" vertex="1">
+                    <mxGeometry relative="1" x="-0.8" y="-1" as="geometry">
+                        <mxPoint x="16" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-100" connectable="0" parent="-KDuhQROSD_pSn-5lxhi-98" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" value="0..*" vertex="1">
+                    <mxGeometry relative="1" x="0.8" y="-1" as="geometry">
+                        <mxPoint x="22" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-101" edge="1" parent="1" source="-KDuhQROSD_pSn-5lxhi-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;labelBackgroundColor=default;fontSize=12;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="-KDuhQROSD_pSn-5lxhi-47" value="mengelola">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-102" connectable="0" parent="-KDuhQROSD_pSn-5lxhi-101" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" value="0..*" vertex="1">
+                    <mxGeometry relative="1" x="-0.75" y="-1" as="geometry">
+                        <mxPoint x="22" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-103" connectable="0" parent="-KDuhQROSD_pSn-5lxhi-101" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" value="0..*" vertex="1">
+                    <mxGeometry relative="1" x="0.75" y="-1" as="geometry">
+                        <mxPoint x="22" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-104" edge="1" parent="1" source="-KDuhQROSD_pSn-5lxhi-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;labelBackgroundColor=default;fontSize=12;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.9;entryY=0;entryDx=0;entryDy=0;" target="-KDuhQROSD_pSn-5lxhi-35" value="memproses keputusan">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-105" connectable="0" parent="-KDuhQROSD_pSn-5lxhi-104" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" value="0..1" vertex="1">
+                    <mxGeometry relative="1" x="-0.9" y="-1" as="geometry">
+                        <mxPoint y="-12" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-106" connectable="0" parent="-KDuhQROSD_pSn-5lxhi-104" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" value="0..*" vertex="1">
+                    <mxGeometry relative="1" x="0.9" y="-1" as="geometry">
+                        <mxPoint x="24" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-107" edge="1" parent="1" source="-KDuhQROSD_pSn-5lxhi-63" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=0;endSize=12;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryY=1;entryDx=0;entryDy=0;entryX=0.2368;" target="-KDuhQROSD_pSn-5lxhi-25" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="-KDuhQROSD_pSn-5lxhi-108" edge="1" parent="1" source="-KDuhQROSD_pSn-5lxhi-68" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=0;endSize=12;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryY=1;entryDx=0;entryDy=0;entryX=0.7632;" target="-KDuhQROSD_pSn-5lxhi-25" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

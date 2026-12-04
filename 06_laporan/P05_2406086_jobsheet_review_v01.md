@@ -1,0 +1,5 @@
+
+| No. | Temuan | Perbaikan yang Diperlukan | Alasan |
+|---|---|---|---|
+| 1 | Skenario use case khusus SIA-UC11, SIA-UC12, dan SIA-UC13 masih mengulang langkah-langkah proses yang sudah dijelaskan pada SIA-UC10. | Ringkas skenario ketiga use case khusus agar hanya memuat perilaku pembeda masing-masing, kemudian rujuk langkah bersama ke skenario SIA-UC10. | Jobsheet P05 menetapkan bahwa generalization use case ditulis dengan satu skenario umum yang memuat perilaku bersama, sedangkan skenario khusus hanya memuat perilaku pembeda. |
+| 2 | Beberapa langkah skenario masih menggabungkan lebih dari satu aksi dalam satu langkah. Contohnya SIA-UC08 langkah 11, SIA-UC09 langkah 7, SIA-UC10 langkah 10, serta SIA-UC11 dan SIA-UC12 langkah 8. | Pisahkan aksi yang digabung dalam satu langkah menjadi langkah-langkah tersendiri, dengan penomoran yang tetap berurutan. | Jobsheet P05 menetapkan bahwa satu langkah hanya memuat satu aksi agar setiap interaksi aktor dan respons sistem dapat diperiksa secara terpisah. |
