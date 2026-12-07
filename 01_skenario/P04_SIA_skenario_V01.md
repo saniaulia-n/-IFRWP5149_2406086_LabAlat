@@ -126,7 +126,7 @@ Keterangan
 | Include | Tidak ada. |
 | Collaboration | SIA-CO01: Input Nilai Mata Kuliah |
 
-### Alur Utama
+ Alur Utama
 
 | Langkah | Tindakan Dosen | Respons Sistem |
 | 1 | Memilih fungsi input nilai mata kuliah. | Menampilkan daftar mata kuliah yang diampu dosen. |
@@ -136,7 +136,7 @@ Keterangan
 | 5 | Menyimpan nilai. | Menyimpan nilai mahasiswa pada mata kuliah yang sesuai tanpa memublikasikannya secara otomatis. |
 | 6 | Melihat hasil penyimpanan. | Menampilkan konfirmasi bahwa nilai berhasil disimpan. |
 
-### Alur Alternatif atau Pengecualian
+ Alur Alternatif atau Pengecualian
 
 - **A1: Dosen bukan pengampu mata kuliah yang dipilih (pada langkah 4).** Sistem menolak penyimpanan nilai dan menampilkan pemberitahuan bahwa dosen tidak memiliki hak untuk menginput nilai pada mata kuliah tersebut. Pascakondisi gagal berlaku.
 
@@ -145,9 +145,9 @@ Keterangan
 - **A3: Penyimpanan gagal (pada langkah 5).** Sistem menampilkan pemberitahuan bahwa penyimpanan gagal. Nilai baru tidak dianggap berhasil tersimpan dan pascakondisi gagal berlaku.
 
 
-## 2. SIA-UC09: Lihat KHS
+ 2. SIA-UC09: Lihat KHS
 
-### Informasi *Use Case*
+ Informasi *Use Case*
 
 | Elemen                | SIA-UC09: Lihat KHS                                                                        |
 |-----------------------|--------------------------------------------------------------------------------------------|
@@ -162,7 +162,7 @@ Keterangan
 | Include               | Tidak ada.                                                                                 |
 | Collaboration         | SIA-CO02: Lihat KHS                                                                        |
 
-### Alur Utama
+Alur Utama
 
 | Langkah | Tindakan Mahasiswa                   | Respons Sistem                                                     |
 |--------:|--------------------------------------|--------------------------------------------------------------------|
@@ -170,7 +170,7 @@ Keterangan
 |       2 | Memilih semester yang ingin dilihat. | Mengambil data KHS untuk semester yang dipilih.                    |
 |       3 | Melihat KHS.                         | Menampilkan KHS yang hanya berisi nilai yang sudah dipublikasikan. |
 
-### Alur Alternatif atau Pengecualian
+Alur Alternatif atau Pengecualian
 
 - **A1: Belum ada nilai yang dipublikasikan.** Sistem tidak menampilkan nilai yang belum dipublikasikan dan memberikan informasi bahwa KHS belum tersedia atau belum lengkap untuk semester tersebut.
 

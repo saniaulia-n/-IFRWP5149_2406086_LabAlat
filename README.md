@@ -6,6 +6,7 @@
                   COLLABORATION **
   📫 pertemuan 5 **SKENARIO USE CASE: DARI DIAGRAM KE LANGKAH KEGIATAN **
   📫 pertemuan 6 **Activity Diagram : Dari Skenario ke Alur Aktivitas **
+  📫 Assessment
   📫 pertemuan 7 **Sequence Diagram: Interaksi Objek berdasarkan Skenario dan Kandidat Class **
 <h3 align="left">Connect with me:</h3>
 <p align="left">
