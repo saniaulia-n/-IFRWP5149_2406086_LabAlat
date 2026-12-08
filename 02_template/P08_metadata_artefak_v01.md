@@ -1,6 +1,6 @@
 ID artefak         : LAB-P08-UC
-Judul              : SEQUENCE DIAGRAM: INTERAKSI OBJEK BERDASARKAN
-                     SKENARIO DAN KANDIDAT CLASS
+Judul              : CLASS DIAGRAM DESAIN: DARI KEBUTUHAN DAN SKENARIO KE 
+                     MODEL DESAIN 
 Pertemuan          : 08
 Sumber kebutuhan   : modul
 Jenis/status       : Use case diagram / relasi
